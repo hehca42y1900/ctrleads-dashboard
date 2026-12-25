@@ -30,7 +30,7 @@ button[disabled]{opacity:.6;cursor:wait}
 <script>
 (function(){
 var SALT='e2e85077919336ac3b525d34f2077f9a', ITER=600000, LS='ctrleads-cabinet-key-v1';
-var PARTS=['./payload.p1.b64?v=f1999f09ae','./payload.p2.b64?v=f1999f09ae'];
+var PARTS=['./payload.p1.b64?v=b35fc3c000','./payload.p2.b64?v=b35fc3c000','./payload.p3.b64?v=b35fc3c000'];
 var b64=function(s){var b=atob(s),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u;};
 var hex=function(h){var u=new Uint8Array(h.length/2);for(var i=0;i<u.length;i++)u[i]=parseInt(h.substr(i*2,2),16);return u;};
 var msg=document.getElementById('msg'), go=document.getElementById('go');
